@@ -1,0 +1,46 @@
+{
+  "patch": "Update 6: Ascension Act II (2026-11-28)",
+  "source_guide": "https://glorybound.app/ascension",
+  "queues": [
+    "Solo",
+    "Duo (added in Update 6: Act II)",
+    "4-Player Squad"
+  ],
+  "max_round": 100,
+  "season_pass_tiers": 30,
+  "hardcore_milestones": [
+    {
+      "round": 1,
+      "tier": "Standard Colosseum",
+      "focus": "Gym Strength training, Fortuna farming"
+    },
+    {
+      "round": 21,
+      "tier": "Lava",
+      "focus": "First Hardcore escalation, upgraded Epic/Legendary gear"
+    },
+    {
+      "round": 41,
+      "tier": "Insane",
+      "focus": "Higher wave density, AoE Blessings"
+    },
+    {
+      "round": 61,
+      "tier": "Nightmare",
+      "focus": "High-HP waves & The Emperor boss; Giant Slayer + Scutum Vigor"
+    },
+    {
+      "round": 81,
+      "tier": "Ascension (81-100 Endless Island)",
+      "focus": "Divine gear set bonuses, Secret/Mythic Blessings, disciplined revives"
+    }
+  ],
+  "survival_bosses": [
+    "War Lion",
+    "Cerberus",
+    "Phobetor",
+    "The Emperor",
+    "Hades",
+    "Gaea"
+  ]
+}

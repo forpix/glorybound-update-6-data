@@ -1,0 +1,32 @@
+{
+  "four_piece_bonus": true,
+  "source_guide": "https://glorybound.app/equipment",
+  "forge_embers_note": "Earned in Survival waves 21-60 (daily cap) and by salvaging duplicate Epic/Legendary gear via Inventory (G)",
+  "sets": [
+    {
+      "name": "Champion",
+      "source": "Colosseum chests & Survival drops",
+      "best_use": "Coin & XP farming with Fortuna builds"
+    },
+    {
+      "name": "Triumph",
+      "source": "Colosseum chests & Survival drops",
+      "best_use": "Cash payouts & Survival resource economy"
+    },
+    {
+      "name": "Jupiter Tonans",
+      "source": "High-tier chests & Forge crafting",
+      "best_use": "Blessing & active ability damage (Numen builds)"
+    },
+    {
+      "name": "Sol Invictus",
+      "source": "High-tier chests & Forge crafting",
+      "best_use": "Physical weapon damage (Gladius Lancer/Berserker/Gladiator)"
+    },
+    {
+      "name": "Imperator",
+      "source": "Weekly Raids, Sigils & Umbra Shop",
+      "best_use": "Endgame raid scaling alongside Divine drops"
+    }
+  ]
+}

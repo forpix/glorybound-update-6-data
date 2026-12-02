@@ -1,0 +1,119 @@
+{
+  "root_node": {
+    "name": "Gladiator's Oath",
+    "cost_points": 1,
+    "effect": "Baseline damage and max HP; unlocks all 4 branches"
+  },
+  "interactive_planner": "https://glorybound.app/skill-tree",
+  "branches": [
+    {
+      "name": "Fortuna",
+      "focus": "Coin, XP, and chest farming",
+      "nodes": [
+        "Coin Purse",
+        "Plunder",
+        "Golden Touch",
+        "Midas Touch",
+        "Lucky Coin",
+        "Treasure Hunter"
+      ]
+    },
+    {
+      "name": "Gladius",
+      "focus": "Weapon damage, tempo, and boss scaling",
+      "nodes": [
+        "Sharpened Edge",
+        "Quick Hands",
+        "Keen Eye",
+        "Beast Hunter",
+        "Giant Slayer",
+        "Wrath of Mars"
+      ]
+    },
+    {
+      "name": "Scutum",
+      "focus": "Defense, HP, mobility, and revive stability",
+      "nodes": [
+        "Iron Skin",
+        "Hardened",
+        "Vigor",
+        "Light Step",
+        "Unyielding",
+        "Blood Pact",
+        "Unbreakable"
+      ]
+    },
+    {
+      "name": "Numen",
+      "focus": "Active abilities and Blessing multipliers",
+      "nodes": [
+        "Inner Fire",
+        "Swift Rites",
+        "Quick Recall",
+        "Arcane Might",
+        "Divine Favor",
+        "Focused Mind",
+        "Will of the Gods"
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Early Fortuna Farmer",
+      "goal": "Rounds 1-40 Coin & chest economy",
+      "priorities": [
+        "Coin Purse",
+        "Plunder",
+        "Golden Touch",
+        "Sharpened Edge"
+      ]
+    },
+    {
+      "name": "Gladiator Colosseum Tank",
+      "goal": "Solo / Duo / 4P frontline aggro",
+      "priorities": [
+        "Iron Skin",
+        "Vigor",
+        "Hardened",
+        "Unyielding",
+        "Sharpened Edge"
+      ]
+    },
+    {
+      "name": "Lancer Boss DPS",
+      "goal": "Trials 1-4 & Glaucus Extreme",
+      "priorities": [
+        "Sharpened Edge",
+        "Quick Hands",
+        "Keen Eye",
+        "Giant Slayer",
+        "Inner Fire"
+      ]
+    },
+    {
+      "name": "Archer Ranged Kite",
+      "goal": "Wave clear & PvP kiting",
+      "priorities": [
+        "Sharpened Edge",
+        "Quick Hands",
+        "Keen Eye",
+        "Inner Fire",
+        "Focused Mind",
+        "Arcane Might",
+        "Light Step"
+      ]
+    },
+    {
+      "name": "Ascension Endgame",
+      "goal": "Nightmare 61 to Round 100",
+      "priorities": [
+        "Inner Fire",
+        "Arcane Might",
+        "Divine Favor",
+        "Will of the Gods",
+        "Giant Slayer",
+        "Vigor"
+      ]
+    }
+  ]
+}

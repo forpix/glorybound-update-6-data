@@ -1,0 +1,43 @@
+{
+  "patch": "Update 6: Ascension Act II (2026-11-28)",
+  "source_guide": "https://glorybound.app/trials",
+  "sequential_trials": [
+    {
+      "order": 1,
+      "name": "Ignis",
+      "theme": "Fire opening check",
+      "key_mechanic": "Punish heavy fire windups during recovery frames"
+    },
+    {
+      "order": 2,
+      "name": "Glaucus",
+      "title": "The Drowned Titan",
+      "theme": "Water floor hazards & slams",
+      "key_mechanic": "Rotate out of pooled water zones and telegraphed slams; upgraded in Act II via Glaucus Extreme weekly raid"
+    },
+    {
+      "order": 3,
+      "name": "Hydra of Lerna",
+      "scaled_hp_note": "~88,000+ HP (4P)",
+      "timer_minutes": 12,
+      "key_mechanic": "Focus one head at a time, grab torch from brazier, sear bleeding stump immediately to prevent regeneration"
+    },
+    {
+      "order": 4,
+      "name": "Janus",
+      "scaled_hp_note": "155,000+ HP (4P)",
+      "key_mechanic": "Sidestep perpendicular to Eclipse Lances beams or break line of sight"
+    }
+  ],
+  "weekly_extreme_raids": [
+    {
+      "name": "Glaucus Extreme",
+      "added_in": "Update 6: Ascension Act II (Nov 28, 2026)",
+      "rewards": "Mythic & Divine endgame gear and set upgrade materials (exact drop % unpublished)"
+    },
+    {
+      "name": "Janus Extreme",
+      "rewards": "Endgame weekly raid loot & Imperator progression"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "patch": "Update 6: Ascension Act II (2026-11-28)",
+  "combat_update": "Basic weapon chains expanded from 3-hit to 4-hit combos in Update 6: Act II",
+  "source_guide": "https://glorybound.app/classes",
+  "classes": [
+    {
+      "name": "Gladiator",
+      "weapon": "Sword and Shield",
+      "difficulty": "Beginner-friendly",
+      "role": "Frontline tank, aggro control, safe revives",
+      "endgame_blessing": "Wings of the Inferno",
+      "mythic_backup": "Judgement of Sol",
+      "skill_focus": [
+        "Scutum",
+        "Gladius"
+      ]
+    },
+    {
+      "name": "Lancer",
+      "weapon": "Spear",
+      "difficulty": "Intermediate",
+      "role": "All-round melee boss DPS with extended reach",
+      "endgame_blessing": "Wrath of Jupiter",
+      "mythic_backup": "Seraph of the Sun",
+      "skill_focus": [
+        "Gladius",
+        "Numen"
+      ]
+    },
+    {
+      "name": "Archer",
+      "weapon": "Bow",
+      "difficulty": "Intermediate to High",
+      "role": "Ranged kiting, backline wave clear, PvP pressure",
+      "endgame_blessing": "Seraph of the Sun",
+      "mythic_backup": "Wrath of Jupiter",
+      "skill_focus": [
+        "Gladius",
+        "Numen"
+      ]
+    },
+    {
+      "name": "Berserker",
+      "weapon": "Greatsword",
+      "difficulty": "High risk / high reward",
+      "role": "Heavy cleave burst; dash-cancel 4-hit finisher before boss slams",
+      "endgame_blessing": "Wings of the Inferno",
+      "mythic_backup": "Wrath of Jupiter / Phoenix Dash",
+      "skill_focus": [
+        "Gladius",
+        "Scutum"
+      ]
+    }
+  ]
+}

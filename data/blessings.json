@@ -1,0 +1,251 @@
+{
+  "game": "GloryBound (Roblox)",
+  "place_id": 137629355240872,
+  "universe_id": 10768652372,
+  "patch": "Update 6: Ascension Act II (2026-11-28)",
+  "verified_at": "2026-12-03",
+  "source_guide": "https://glorybound.app/",
+  "pools": {
+    "normal_spin_cost_coins": 1000,
+    "chase_multiplier": 2,
+    "rarities": [
+      {
+        "rarity": "Secret",
+        "normal_pool": "~0.015% (Act I baseline)",
+        "lucky_pool": "~0.749%"
+      },
+      {
+        "rarity": "Mythic",
+        "normal_pool": "~0.4%",
+        "lucky_pool": "~2.49%"
+      },
+      {
+        "rarity": "Legendary",
+        "normal_pool": "~1.95%",
+        "lucky_pool": "~12%"
+      },
+      {
+        "rarity": "Epic",
+        "normal_pool": "~7.64% (~1.91% each)",
+        "lucky_pool": "~30.9% (~7.75% each)"
+      },
+      {
+        "rarity": "Rare",
+        "normal_pool": "~30%",
+        "lucky_pool": "~53.9%"
+      },
+      {
+        "rarity": "Common",
+        "normal_pool": "~60%",
+        "lucky_pool": "Skipped"
+      }
+    ]
+  },
+  "blessings": [
+    {
+      "name": "Wings of the Inferno",
+      "tier": "S",
+      "rarity": "Secret",
+      "normal_rate": "~0.005% individual",
+      "best_classes": [
+        "Gladiator",
+        "Berserker"
+      ],
+      "role": "Peak late-game frontline DPS & boss burst"
+    },
+    {
+      "name": "Seraph of the Sun",
+      "tier": "S",
+      "rarity": "Secret",
+      "normal_rate": "~0.01% individual",
+      "best_classes": [
+        "Archer",
+        "Gladiator",
+        "Lancer"
+      ],
+      "role": "Explosive wide AoE wave clear for Round 100"
+    },
+    {
+      "name": "Labors of Hercules",
+      "tier": "S",
+      "rarity": "Secret",
+      "normal_rate": "Pending official Act II table",
+      "added_in": "Update 6: Ascension Act II",
+      "best_classes": [
+        "Gladiator",
+        "Lancer",
+        "Archer",
+        "Berserker"
+      ],
+      "role": "3rd Secret Blessing added Nov 28, 2026"
+    },
+    {
+      "name": "Wrath of Jupiter",
+      "tier": "A",
+      "rarity": "Mythic",
+      "normal_rate": "~0.2% individual (~0.4% with 2x Chase)",
+      "best_classes": [
+        "Lancer",
+        "Berserker"
+      ],
+      "role": "Top practical Mythic boss shredder for Trials"
+    },
+    {
+      "name": "Judgement of Sol",
+      "tier": "A",
+      "rarity": "Mythic",
+      "normal_rate": "~0.2% individual (~0.4% with 2x Chase)",
+      "best_classes": [
+        "Gladiator",
+        "Lancer"
+      ],
+      "role": "Frontline AoE crowd clear while holding aggro"
+    },
+    {
+      "name": "Phoenix Dash",
+      "tier": "B",
+      "rarity": "Legendary",
+      "normal_rate": "~1.95% Legendary pool",
+      "best_classes": [
+        "Gladiator",
+        "Berserker",
+        "Lancer"
+      ],
+      "role": "Fast repositioning dash with fire trail"
+    },
+    {
+      "name": "Thunder Spear",
+      "tier": "B",
+      "rarity": "Epic",
+      "normal_rate": "~1.91% individual",
+      "best_classes": [
+        "Lancer",
+        "Archer"
+      ],
+      "role": "Long-range lightning poke"
+    },
+    {
+      "name": "Flame Crescent",
+      "tier": "B",
+      "rarity": "Epic",
+      "normal_rate": "~1.91% individual",
+      "best_classes": [
+        "Gladiator",
+        "Berserker"
+      ],
+      "role": "Melee sweeping fire arc for wave farming"
+    },
+    {
+      "name": "Frost Nova",
+      "tier": "B",
+      "rarity": "Epic",
+      "normal_rate": "~1.91% individual",
+      "best_classes": [
+        "Archer",
+        "Gladiator"
+      ],
+      "role": "Area crowd control nuke against swarms"
+    },
+    {
+      "name": "Shadow Step",
+      "tier": "B",
+      "rarity": "Epic",
+      "normal_rate": "~1.91% individual",
+      "best_classes": [
+        "Berserker",
+        "Lancer"
+      ],
+      "role": "Defensive mobility for dodging boss telegraphs"
+    },
+    {
+      "name": "Piercing Pilum",
+      "tier": "C",
+      "rarity": "Rare",
+      "normal_rate": "~30% Rare pool",
+      "best_classes": [
+        "Lancer"
+      ],
+      "role": "60-unit line strike (x2.9 weapon damage, 9.8s CD)"
+    },
+    {
+      "name": "Caesar's Comet",
+      "tier": "C",
+      "rarity": "Rare",
+      "normal_rate": "~30% Rare pool",
+      "best_classes": [
+        "Gladiator",
+        "Berserker"
+      ],
+      "role": "Opening cluster impact strike"
+    },
+    {
+      "name": "Iron Skin",
+      "tier": "C",
+      "rarity": "Rare",
+      "normal_rate": "~30% Rare pool",
+      "best_classes": [
+        "Gladiator"
+      ],
+      "role": "Early mitigation filler"
+    },
+    {
+      "name": "Wolf Fang",
+      "tier": "C",
+      "rarity": "Rare",
+      "normal_rate": "~30% Rare pool",
+      "best_classes": [
+        "Lancer",
+        "Berserker"
+      ],
+      "role": "Early melee strike"
+    },
+    {
+      "name": "Whirl Cut",
+      "tier": "D",
+      "rarity": "Common",
+      "normal_rate": "~60% Common pool",
+      "best_classes": [
+        "Gladiator",
+        "Berserker"
+      ],
+      "role": "360-degree cleave (x1.7 weapon damage, 8.4s CD)"
+    },
+    {
+      "name": "Power Strike",
+      "tier": "D",
+      "rarity": "Common",
+      "normal_rate": "~60% Common pool",
+      "best_classes": [
+        "Gladiator",
+        "Lancer",
+        "Archer",
+        "Berserker"
+      ],
+      "role": "Basic starter single-target strike"
+    },
+    {
+      "name": "Brute Rush",
+      "tier": "D",
+      "rarity": "Common",
+      "normal_rate": "~60% Common pool",
+      "best_classes": [
+        "Gladiator",
+        "Berserker"
+      ],
+      "role": "Basic forward melee charge"
+    },
+    {
+      "name": "Sand Toss",
+      "tier": "D",
+      "rarity": "Common",
+      "normal_rate": "~60% Common pool",
+      "best_classes": [
+        "Gladiator",
+        "Lancer",
+        "Archer",
+        "Berserker"
+      ],
+      "role": "Opening disruption filler"
+    }
+  ]
+}
